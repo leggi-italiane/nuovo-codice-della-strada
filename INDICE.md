@@ -232,6 +232,7 @@
 - [Art. 212. · Sanzione accessoria dell'obbligo di sospendere una determinata attivita'](art-212.md)
 - [Art. 213. · Misura cautelare del sequestro e sanzione accessoria della confisca amministrativa](art-213.md)
 - [Art. 214. · Fermo amministrativo del veicolo](art-214.md)
+- [Art. 214-bis. · (Alienazione dei veicoli nei casi di sequestro amministrativo, fermo e confisca).](art-214-bis.md)
 - [Art. 215. · Sanzione accessoria della rimozione o blocco del veicolo](art-215.md)
 - [Art. 216. · Sanzione accessoria del ritiro dei documenti di circolazione, della targa o della patente di guida](art-216.md)
 - [Art. 217. · Sanzione accessoria della sospensione della carta di circolazione](art-217.md)
