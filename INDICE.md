@@ -106,7 +106,7 @@
 - [Sezione III Documenti di circolazione e immatricolazione](altro/chp_VIII.md)
 - [Art. 93. · Formalita' necessarie per la circolazione degli autoveicoli, motoveicoli e rimorchi](art-093.md)
 - [art. 94](art-094.md)
-- [Art. 95.](art-095.md)
+- [Art. 95. · Carta provvisoria di circolazione , duplicato ed estratto della carta di circolazione](art-095.md)
 - [Art. 96. · Adempimenti conseguenti al mancato pagamento della tassa automobilistica](art-096.md)
 - [Art. 97. · Circolazione dei ciclomotori](art-097.md)
 - [Art. 98. · Circolazione di prova](art-098.md)
