@@ -109,7 +109,7 @@
 - [Art. 97. · Formalita' necessarie per la circolazione dei ciclomotori](art-097.md)
 - [Art. 98. · Circolazione di prova](art-098.md)
 - [Art. 99. · Foglio di via](art-099.md)
-- [Art. 100.](art-100.md)
+- [Art. 100. · Targhe di immatricolazione degli autoveicoli, dei motoveicoli e dei rimorchi](art-100.md)
 - [Art. 101. · Produzione, distribuzione, restituzione e ritiro delle targhe](art-101.md)
 - [Art. 102. · Smarrimento, sottrazione, deterioramento e distruzione di targa](art-102.md)
 - [Art. 103. · Obblighi conseguenti alla cessazione della circolazione dei veicoli a motore e dei rimorchi](art-103.md)
