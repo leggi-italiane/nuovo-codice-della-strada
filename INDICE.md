@@ -138,7 +138,6 @@
 - [Art. 124. · Guida delle macchine agricole e delle macchine operatrici](art-124.md)
 - [Art. 125. · Validita' della patente di guida](art-125.md)
 - [Art. 126. · Durata e conferma della validita' della patente di guida](art-126.md)
-- [Art. 127. · Permesso provvisorio di guida](art-127.md)
 - [Art. 128. · Revisione della patente di guida](art-128.md)
 - [Art. 129. · Sospensione della patente di guida](art-129.md)
 - [Art. 130. · Revoca della patente di guida](art-130.md)
