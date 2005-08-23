@@ -144,6 +144,7 @@
 - [Art. 128. · Revisione della patente di guida](art-128.md)
 - [Art. 129. · Sospensione della patente di guida](art-129.md)
 - [Art. 130. · Revoca della patente di guida](art-130.md)
+- [Art. 130-bis. · (Revoca della patente di guida in caso di violazioni che provochino la morte di altre persone).](art-130-bis.md)
 - [Art. 131. · Agenti diplomatici esteri](art-131.md)
 - [Art. 132. · Circolazione dei veicoli immatricolati negli Stati esteri](art-132.md)
 - [Art. 133. · Sigla distintiva dello Stato di immatricolazione](art-133.md)
