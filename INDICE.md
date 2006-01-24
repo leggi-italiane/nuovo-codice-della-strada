@@ -235,7 +235,7 @@
 - [Art. 214. · Fermo amministrativo del veicolo](art-214.md)
 - [Art. 214-bis. · (Alienazione dei veicoli nei casi di sequestro amministrativo, fermo e confisca).](art-214-bis.md)
 - [Art. 215. · Sanzione accessoria della rimozione o blocco del veicolo](art-215.md)
-- [Art. 216. · Sanzione accessoria del ritiro dei documenti di circolazione, della targa o della patente di guida](art-216.md)
+- [art. 216](art-216.md)
 - [Art. 217. · Sanzione accessoria della sospensione della carta di circolazione](art-217.md)
 - [Art. 218. · Sanzione accessoria della sospensione della patente](art-218.md)
 - [Art. 219. · Revoca della patente di guida](art-219.md)
