@@ -246,6 +246,7 @@
 - [Art. 222. · Sanzioni amministrative accessorie all'accertamento di reati](art-222.md)
 - [Art. 223. · Ritiro della patente in conseguenza a ipotesi di reato](art-223.md)
 - [art. 224](art-224.md)
+- [Art. 224-bis. · (Obblighi del condannato).](art-224-bis.md)
 - [TITOLO VII DISPOSIZIONI FINALI E TRANSITORIE Capo I DISPOSIZIONI FINALI](altro/chp_XVI.md)
 - [Art. 225. · Istituzione di archivi ed anagrafe nazionali](art-225.md)
 - [Art. 226. · Organizzazione degli archivi e dell'anagrafe nazionale](art-226.md)
