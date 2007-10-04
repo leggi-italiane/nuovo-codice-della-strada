@@ -202,7 +202,7 @@
 - [Art. 184. · Circolazione degli animali, degli armenti e delle greggi](art-184.md)
 - [Art. 185. · Circolazione e sosta delle auto-caravan](art-185.md)
 - [Art. 186. · (Guida sotto l'influenza dell'alcool).](art-186.md)
-- [Art. 187. · (Guida in stato di alterazione psico-fisica per uso di sostanze stupefacenti).](art-187.md)
+- [Art. 187. · Guida in stato di alterazione psico-fisica per uso di sostanze stupefacenti).](art-187.md)
 - [Art. 188. · Circolazione e sosta dei veicoli al servizio di persone invalide](art-188.md)
 - [Art. 189. · Comportamento in caso di incidente](art-189.md)
 - [Art. 190. · Comportamento dei pedoni](art-190.md)
