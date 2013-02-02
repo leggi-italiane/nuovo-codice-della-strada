@@ -139,7 +139,7 @@
 - [Art. 121. · Esame di idoneita'](art-121.md)
 - [Art. 122. · Esercitazioni di guida](art-122.md)
 - [Art. 123. · Autoscuole](art-123.md)
-- [Art. 124. · Guida delle macchine agricole e delle macchine operatrici](art-124.md)
+- [Art. 124. · \Testo applicabile dal 19 gennaio 2013\ Guida delle macchine agricole e delle macchine operatrici](art-124.md)
 - [Art. 125. · (Gradualita' ed equivalenze delle patenti di guida).](art-125.md)
 - [Art. 126. · (Durata e conferma della validita' della patente di guida).](art-126.md)
 - [Art. 126-bis. · Patente a punti](art-126-bis.md)

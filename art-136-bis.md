@@ -1,4 +1,4 @@
-## Art. 136-bis. · (Disposizioni in materia di patenti di guida e di abilitazioni professionali rilasciate da Stati dell'Unione europea o dello Spazio economico europeo).
+## Art. 136-bis. · Disposizioni in materia di patenti di guida e di abilitazioni professionali rilasciate da Stati dell'Unione europea o dello Spazio economico europeo).
 
 1. Le patenti di guida rilasciate dagli Stati membri dell'Unione europea e dello Spazio economico europeo sono equiparate alle corrispondenti patenti di guida italiane. I conducenti muniti di patente di guida rilasciata da uno Stato appartenente all'Unione europea o allo Spazio economico europeo, sono tenuti all'osservanza di tutte le disposizioni e le norme di comportamento stabilite nel presente codice; ai medesimi si applicano le sanzioni previste per i titolari di patente italiana.
 
@@ -16,4 +16,4 @@
 
 8. Il titolare di patente di guida o altra abilitazione professionale, rilasciata da uno Stato dell'Unione europea o dello Spazio economico europeo, residente in Italia ai sensi dell'articolo 118-bis, che circola con i predetti documenti scaduti di validita', e' soggetto alla sanzione amministrativa pecuniaria di cui all'articolo 126, comma 11. Alla violazione consegue la sanzione amministrativa accessoria del ritiro del documento scaduto di validita', secondo le norme del capo I, sezione II, del titolo VI. Le medesime sanzioni si applicano nell'ipotesi di violazione delle disposizioni del comma 3, ultimo periodo.
 
-9. Il titolare di patente di guida o altra abilitazione professionale, rilasciata da uno Stato dell'Unione europea o dello Spazio economico europeo, non residente in Italia ai sensi dell'articolo 118-bis, che circola con i predetti documenti scaduti di validita', e' soggetto alla sanzione amministrativa pecuniaria di cui all'articolo 126, comma 11. Si applicano le disposizioni dell'articolo 135, comma 12, quinto periodo.
+9. Il titolare di patente di guida o altra abilitazione professionale, rilasciata da uno Stato dell'Unione europea o dello Spazio economico europeo, non residente in Italia ai sensi dell'articolo 118-bis, che circola con i predetti documenti scaduti di validita', e' soggetto alla sanzione amministrativa pecuniaria di cui all'articolo 126, comma 11. Si applicano le disposizioni dell'articolo 135, comma 13, terzo periodo.
