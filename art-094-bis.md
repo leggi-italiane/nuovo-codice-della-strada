@@ -1,6 +1,6 @@
 ## Art. 94-bis. · (Divieto di intestazione fittizia dei veicoli).
 
-1. La carta di circolazione di cui all'articolo 93, il certificato di proprieta' di cui al medesimo articolo e il certificato di circolazione di cui all'articolo 97 non possono essere rilasciati qualora risultino situazioni di intestazione o cointestazione simulate o che eludano o pregiudichino l'accertamento del responsabile civile della circolazione di un veicolo.
+1. La carta di circolazione di cui all'articolo 93 ... e il certificato di circolazione di cui all'articolo 97 non possono essere rilasciati qualora risultino situazioni di intestazione o cointestazione simulate o che eludano o pregiudichino l'accertamento del responsabile civile della circolazione di un veicolo.
 
 2. Salvo che il fatto costituisca reato, chiunque richieda o abbia ottenuto il rilascio dei documenti di cui al comma 1 in violazione di quanto disposto dal medesimo comma 1 e' punito con la sanzione amministrativa del pagamento di una somma da € 532 a € 2.127. La sanzione di cui al periodo precedente si applica anche a chi abbia la materiale disponibilita' del veicolo al quale si riferisce l'operazione, nonche' al soggetto proprietario dissimulato.
 

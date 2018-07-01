@@ -4,6 +4,6 @@
 
 Qualora gli organi o enti di cui al periodo precedente non presentino richiesta di assegnazione, i beni sono posti in vendita. Se la procedura di vendita e' antieconomica, con provvedimento del dirigente del competente ufficio del Ministero dell'economia e delle finanze e' disposta la cessione gratuita o la distruzione del bene.
 
-Il provvedimento e' comunicato al pubblico registro automobilistico per l'aggiornamento delle iscrizioni. Si applicano le disposizioni del comma 3-bis dell' articolo 214-bis.
+Il provvedimento e' comunicato all'ufficio competente del Dipartimento per i trasporti, la navigazione, gli affari generali e del personale per l'aggiornamento delle iscrizioni al P.R.A.. Si applicano le disposizioni del comma 3-bis dell' articolo 214-bis.
 
-2. Si applicano, in quanto compatibili, l'articolo 2-undecies della legge 31 maggio 1965, n. 575, e successive modificazioni, e l'articolo 301-bis del testo unico delle disposizioni legislative in materia doganale, di cui al decreto del Presidente della Repubblica 23 gennaio 1973, n. 43, e successive modificazioni, concernenti la gestione, la vendita o la distruzione dei beni mobili registrati
+2. Si applicano, in quanto compatibili, l'articolo 2-undecies della legge 31 maggio 1965, n. 575, e successive modificazioni, e l'articolo 301-bis del testo unico delle disposizioni legislative in materia doganale, di cui al decreto del Presidente della Repubblica 23 gennaio 1973, n. 43, e successive modificazioni, concernenti la gestione, la vendita o la distruzione dei beni mobili registrati.
