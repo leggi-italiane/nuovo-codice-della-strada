@@ -318,7 +318,7 @@ Comma 16
 
 Art. 176
 
-... Comma 20, con riferimento al comma 1, lettera b)
+Comma 20, con riferimento al comma 1, lettera b)
 
 10
 
@@ -428,7 +428,7 @@ Comma 2
 
 4
 
-Comma 3 ...
+Comma 3
 
 8
 
@@ -441,5 +441,11 @@ Comma 6
 Comma 7
 
 10
+
+Art. 193
+
+Comma 2
+
+5
 
 Per le patenti rilasciate successivamente al 1 ottobre 2003 a soggetti che non siano gia' titolari di altra patente di categoria B o superiore, i punti riportati nella presente tabella, per ogni singola violazione, sono raddoppiati qualora le violazioni siano commesse entro i primi tre anni dal rilascio. Per gli stessi tre anni, la mancanza di violazioni di una norma di comportamento da cui derivi la decurtazione del punteggio determina l'attribuzione, fermo restando quanto previsto dal comma 5, di un punto all'anno fino ad un massimo di tre punti.
