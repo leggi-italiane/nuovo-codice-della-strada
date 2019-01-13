@@ -190,7 +190,7 @@
 - [Art. 169. · Trasporto di persone, animali e oggetti sui veicoli a motore](art-169.md)
 - [Art. 170. · Trasporto di persone, animali e oggetti sui veicoli a motore a due ruote](art-170.md)
 - [Art. 171. · Uso del casco protettivo per gli utenti di veicoli a due ruote](art-171.md)
-- [Art. 172.](art-172.md)
+- [Art. 172. · (Uso delle cinture di sicurezza e dei sistemi di ritenuta e sicurezza per bambini)](art-172.md)
 - [Art. 173. · Uso di lenti o di determinati apparecchi durante la guida](art-173.md)
 - [Art. 174. · Durata della guida degli autoveicoli adibiti al trasporto di persone o di cose).](art-174.md)
 - [Art. 175. · Condizioni e limitazioni della circolazione sulle autostrade e sulle strade extraurbane principali](art-175.md)
