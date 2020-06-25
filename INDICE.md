@@ -131,6 +131,7 @@
 - [TITOLO IV GUIDA DEI VEICOLI E CONDUZIONE DEGLI ANIMALI](altro/chp_X.md)
 - [Art. 115. · Requisiti per la guida dei veicoli e la conduzione di animali](art-115.md)
 - [Art. 116. · Patente e abilitazioni professionali per la guida di veicoli a motore).](art-116.md)
+- [Art. 116-bis.](art-116-bis.md)
 - [Art. 117. · Limitazioni nella guida](art-117.md)
 - [Art. 118. · Patente e certificato di idoneita' per la guida di filoveicoli](art-118.md)
 - [art. 118-bis](art-118-bis.md)
