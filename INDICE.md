@@ -17,6 +17,7 @@
 - [Art. 10. · Veicoli eccezionali e trasporti in condizioni di eccezionalita'](art-010.md)
 - [Art. 11. · Servizi di polizia stradale](art-011.md)
 - [Art. 12. · Espletamento dei servizi di polizia stradale](art-012.md)
+- [Art. 12-bis. · (Prevenzione ed accertamento delle violazioni in materia di sosta e fermata)](art-012-bis.md)
 - [TITOLO II DELLA COSTRUZIONE E TUTELA DELLE STRADE Capo I COSTRUZIONE E TUTELA DELLE STRADE ED AREE PUBBLICHE](altro/chp_II.md)
 - [Art. 13. · Norme per la costruzione e la gestione delle strade](art-013.md)
 - [Art. 14. · Poteri e compiti degli enti proprietari delle strade](art-014.md)
