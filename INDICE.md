@@ -238,7 +238,7 @@
 - [Art. 210. · Sanzioni amministrative accessorie a sanzioni amministrative pecuniarie in generale](art-210.md)
 - [Art. 211. · Sanzione accessoria dell'obbligo di ripristino dello stato dei luoghi o di rimozione di opere abusive](art-211.md)
 - [Art. 212. · Sanzione accessoria dell'obbligo di sospendere una determinata attivita'](art-212.md)
-- [Art. 213. · (Misura cautelare del sequestro e sanzione accessoria della confisca amministrativa).](art-213.md)
+- [Art. 213. · (Misura cautelare del sequestro e sanzione accessoria della confisca amministrativa)](art-213.md)
 - [Art. 214. · (Fermo amministrativo del veicolo)](art-214.md)
 - [Art. 214-bis. · Alienazione dei veicoli nei casi di sequestro amministrativo, fermo e confisca).](art-214-bis.md)
 - [Art. 214-ter. · (Destinazione dei veicoli confiscati).](art-214-ter.md)
