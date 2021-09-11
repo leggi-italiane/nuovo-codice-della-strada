@@ -210,6 +210,7 @@
 - [art. 186-bis](art-186-bis.md)
 - [Art. 187. · Guida in stato di alterazione psico-fisica per uso di sostanze stupefacenti).](art-187.md)
 - [Art. 188. · Circolazione e sosta dei veicoli al servizio di persone invalide](art-188.md)
+- [art. 188-bis](art-188-bis.md)
 - [Art. 189. · Comportamento in caso di incidente](art-189.md)
 - [Art. 190. · Comportamento dei pedoni](art-190.md)
 - [Art. 191. · Comportamento dei conducenti nei confronti dei pedoni](art-191.md)
