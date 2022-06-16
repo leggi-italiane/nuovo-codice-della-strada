@@ -138,7 +138,7 @@
 - [Art. 118. · Patente e certificato di idoneita' per la guida di filoveicoli](art-118.md)
 - [art. 118-bis](art-118-bis.md)
 - [Art. 119. · Requisiti fisici e psichici per il conseguimento della patente di guida](art-119.md)
-- [Art. 120. · Requisiti morali per ottenere il rilascio dei titoli abilitativi di cui all'articolo 116).](art-120.md)
+- [Art. 120.](art-120.md)
 - [Art. 121. · Esame di idoneita'](art-121.md)
 - [Art. 122. · Esercitazioni di guida](art-122.md)
 - [Art. 123. · Autoscuole](art-123.md)
