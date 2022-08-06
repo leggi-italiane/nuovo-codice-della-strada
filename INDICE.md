@@ -223,6 +223,7 @@
 - [Art. 196. · Principio di solidarieta'](art-196.md)
 - [Art. 197. · Concorso di persone nella violazione](art-197.md)
 - [Art. 198. · Piu' violazioni di norme che prevedono sanzioni amministrative pecuniarie](art-198.md)
+- [Art. 198-bis. · (Disposizioni in materia di illeciti reiterati e relative sanzioni).](art-198-bis.md)
 - [Art. 199. · Non trasmissibilita' dell'obbligazione](art-199.md)
 - [Art. 200. · Contestazione e verbalizzazione delle violazioni](art-200.md)
 - [Art. 201. · Notificazione delle violazioni](art-201.md)
