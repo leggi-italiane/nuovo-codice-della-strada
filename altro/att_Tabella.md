@@ -268,9 +268,17 @@ Commi 10 e 11
 
 Art. 173
 
-Commi 3 e 3-bis
+comma 3
 
-5
+\-8
+
+Comma 3-bis, primo periodo
+
+\-5
+
+Comma 3-bis, secondo periodo
+
+\-10
 
 Art. 174
 
