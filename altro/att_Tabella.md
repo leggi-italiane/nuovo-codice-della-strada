@@ -452,11 +452,11 @@ Art. 192
 
 Comma 6
 
-3
+Comma 6-bis, primo periodo
+
+Comma 6-bis, secondo periodo
 
 Comma 7
-
-10
 
 Art. 193
 
